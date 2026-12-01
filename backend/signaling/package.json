@@ -36,8 +36,8 @@
     "express": "^4.19.0",
     "firebase-admin": "^13.10.0",
     "google-auth-library": "^10.9.1",
-    "resend": "^6.30.0",
+    "resend": "^6.41.0",
     "stripe": "^22.6.2",
-    "ws": "^8.22.0"
+    "ws": "^8.23.1"
   }
 }
