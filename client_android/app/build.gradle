@@ -357,8 +357,8 @@ android {
 }
 
 dependencies {
-    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
-    implementation 'com.google.crypto.tink:tink-android:1.23.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.1'
+    implementation 'com.google.crypto.tink:tink-android:1.24.0'
     implementation 'io.github.webrtc-sdk:android:125.6422.07'
 
     implementation 'androidx.appcompat:appcompat:1.8.0'
@@ -376,7 +376,7 @@ dependencies {
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
     implementation 'androidx.cardview:cardview:1.0.0'
     implementation 'androidx.preference:preference-ktx:1.2.1'
-    implementation 'androidx.fragment:fragment-ktx:1.9.1'
+    implementation 'androidx.fragment:fragment-ktx:1.9.2'
 
     // Google Play Billing (FREE flavor only)
     freeImplementation 'com.android.billingclient:billing:8.2.1'
@@ -386,7 +386,7 @@ dependencies {
     freeImplementation 'com.google.android.ump:user-messaging-platform:3.0.0'
 
     // QR Code generation (ZXing)
-    implementation 'com.google.zxing:core:3.5.4'
+    implementation 'com.google.zxing:core:3.6.0'
 
     // Firebase
     freeImplementation platform('com.google.firebase:firebase-bom:32.7.0')
@@ -405,10 +405,10 @@ dependencies {
 
     // Unit Tests (JVM)
     testImplementation 'junit:junit:4.13.2'
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
     testImplementation 'org.mockito.kotlin:mockito-kotlin:5.4.0'
     testImplementation 'org.json:json:20230227'
-    testImplementation 'com.squareup.okhttp3:mockwebserver:4.12.0'
+    testImplementation 'com.squareup.okhttp3:mockwebserver:4.12.1'
 
     // Instrumented Tests
     androidTestImplementation 'androidx.test:runner:1.7.0'
