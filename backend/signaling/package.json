@@ -32,12 +32,12 @@
   },
   "dependencies": {
     "@getbrevo/brevo": "^5.0.3",
-    "ethers": "^6.17.0",
+    "ethers": "^6.18.0",
     "express": "^4.19.0",
     "firebase-admin": "^13.10.0",
     "google-auth-library": "^10.9.1",
-    "resend": "^6.30.0",
+    "resend": "^6.51.2",
     "stripe": "^22.6.2",
-    "ws": "^8.22.0"
+    "ws": "^8.23.4"
   }
 }
